@@ -272,7 +272,7 @@ def main():
             status_cn = "开放中 ✅" if state["status"] == "open" else "暂停中 ⏸️"
             print("[心跳] 距上次心跳已满间隔，发送「监控正常」通知。")
             send_notification(
-                "✅ Elysian 监控正常运行中",
+                "✅ Puppyboo 监控正常运行中",
                 f"脚本运行正常。当前邀请状态：**{status_cn}**\n\n"
                 f"（这是每 {HEARTBEAT_INTERVAL_HOURS:.0f} 小时一次的例行心跳，"
                 f"用于确认监控还活着，无需理会）",
