@@ -35,7 +35,7 @@ import requests
 # ---------------------------------------------------------------------------
 
 # 要监控的 Discord 邀请码（就是邀请链接 https://discord.gg/XXXX 里的 XXXX 部分）。
-INVITE_CODE = os.environ.get("INVITE_CODE", "elysianhorizon")
+INVITE_CODE = os.environ.get("INVITE_CODE", "puppyboo")
 
 # Server酱 的 SendKey，从环境变量读取（在 GitHub Secrets 里配置为 SERVERCHAN_SENDKEY）。
 SERVERCHAN_SENDKEY = os.environ.get("SERVERCHAN_SENDKEY", "")
@@ -212,8 +212,8 @@ def main():
             # —— 情况 A：从「暂停」变成「开放」（首次发现开放）——
             print("[判断] 状态变化：暂停 -> 开放，发送首次开放通知。")
             send_notification(
-                "🚨 Elysian Horizon开放了！",
-                "Discord 邀请码 `elysianhorizon` 现在已经开放，赶紧加入！\n\n"
+                "🚨 Puppyboo开放了！",
+                "Discord 邀请码 `puppyboo` 现在已经开放，赶紧加入！\n\n"
                 f"链接: https://discord.gg/{INVITE_CODE}",
             )
             # 紧接着再单独发一条「纯链接」通知，标题就是链接本身，方便直接长按复制。
@@ -236,8 +236,8 @@ def main():
                 if elapsed_minutes >= REMIND_AFTER_MINUTES:
                     print("[判断] 距上次提醒已满间隔，再次发送「仍然开放」提醒。")
                     send_notification(
-                        "⚠️ Elysian Horizon仍然开放中",
-                        f"Discord 邀请码 `elysianhorizon` 依然处于开放状态，可以加入！\n\n"
+                        "⚠️ Puppyboo仍然开放中",
+                        f"Discord 邀请码 `puppyboo` 依然处于开放状态，可以加入！\n\n"
                         f"（每 {REMIND_AFTER_MINUTES} 分钟提醒一次，直到关闭为止）\n\n"
                         f"链接: https://discord.gg/{INVITE_CODE}",
                     )
